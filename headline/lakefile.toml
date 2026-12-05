@@ -1,0 +1,30 @@
+name = "C109Headline"
+version = "0.4.0"
+defaultTargets = ["Solution"]
+moreLeanArgs = ["-j2", "-M8192", "-D", "Elab.async=false"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "C109Dependencies"
+srcDir = "proofs"
+roots = ["LeanPool.WeightedClockIdentifiability"]
+
+[[lean_lib]]
+name = "C109Proofs"
+srcDir = "proofs"
+
+[[lean_lib]]
+name = "Interface"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"

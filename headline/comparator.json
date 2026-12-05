@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["C109Palomar.generic_fixed_table_identification"],
+  "definition_names": [],
+  "permitted_axioms": ["Classical.choice", "Quot.sound", "propext"],
+  "enable_nanoda": true
+}

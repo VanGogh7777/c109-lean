@@ -1,0 +1,63 @@
+version: v0.4
+project:
+  name: Fixed-table identification of a hidden cycle affinity
+  description: Generic identification of the full intervention response and original cycle affinity from finite stationary readings, for arbitrary cycle length and admissible finite exteriors.
+  authors:
+  - Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - Mark Gladden
+classification:
+  arxiv:
+  - math.PR
+  msc2020:
+  - 60J27
+  - 93B30
+sources:
+- title: 'Hidden cycle affinities from one stationary sensor: finite interventions, realizability, and kinetic limits'
+  authors:
+  - Mark Gladden
+  type: paper
+  relationship: formalizes
+  location: C109 v0.4, §2 and §3 Theorem 1, pp. 2–4, and Appendix B, pp. 8–11.
+  note: The included manuscript states the exact fixed-table theorem formalized here.
+- title: General Theory of Static Response for Markov Jump Processes
+  authors:
+  - T. Aslyamov
+  - M. Esposito
+  type: paper
+  id: https://arxiv.org/abs/2402.13990v2
+  relationship: background
+  note: Stationary response under calibrated Markov transition interventions.
+- title: Characterizing and Testing Principal Minor Equivalence of Matrices
+  authors:
+  - A. Chatterjee
+  - S. Ghosh
+  - R. Gurjar
+  - R. Raj
+  type: paper
+  id: https://arxiv.org/abs/2410.01961v1
+  relationship: background
+  note: Principal-minor reconstruction informs the coupled determinant analysis.
+status:
+  scope: Theorem 1 for all cycle lengths, exact baseline and multiplier 2 and 3 readings, and independent finite competitor exteriors and positive weights.
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+  - method: agent
+    framework: AbPh research and Lean verification workflows
+    tool_setup: Lean 4.36.0, pinned Mathlib, Lean Lake Comparator
+    prompting_notes: AI systems contributed to the manuscript and wrote the Lean proofs.
+  notes: Mark Gladden designed and directed AbPh through EQP AI and maintains the formalization.
+fidelity:
+  divergences: The cycle length is represented by n + 3 and the path is ordered from port 1 to port 2. The observable, resolved graph, positive weights, gain bound, and original cycle orientation match the manuscript.
+review:
+  status: agent-reviewed
+  notes: An independent source-fidelity review checked the physical model, original-rate density locus, finite table, and competitor quantifiers against the exact v0.4 edition.
+alignment:
+  statements:
+  - source: C109 v0.4, Theorem 1, §3, with the model in §2 and the proof in Appendix B
+    lean: C109Palomar.generic_fixed_table_identification
+    module: Solution
+    status: proved
