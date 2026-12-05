@@ -1,0 +1,84 @@
+version: v0.4
+project:
+  name: Identification from controlled stationary readings
+  description: Generic identification of the original triangle from ordinary or weighted 43-reading K4
+    experiments and conditional recovery of the exact source-oriented pair from the literal PRIME31 readings.
+  authors:
+  - Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - Mark Gladden
+classification:
+  arxiv:
+  - math.PR
+  msc2020:
+  - 60J27
+  - 93B30
+sources:
+- title: 'Hidden cycle affinities from one stationary sensor: finite interventions, realizability, and
+    kinetic limits'
+  authors:
+  - Mark Gladden
+  type: paper
+  relationship: formalizes
+  location: C109 v0.4, §7, pp. 6–7, Appendix D.3, pp. 14–15, and Appendix G, Table 2 and displayed declaration,
+    p. 17.
+  note: The selected formalizations cover the controlled K4 generic identification implications and the
+    conditional literal PRIME31 transfer pair.
+- title: General Theory of Static Response for Markov Jump Processes
+  authors:
+  - T. Aslyamov
+  - M. Esposito
+  type: paper
+  id: https://arxiv.org/abs/2402.13990v2
+  relationship: background
+  note: Related stationary response to calibrated Markov transition interventions. C109 identifies the
+    original cycle from a finite occupation table.
+- title: Characterizing and Testing Principal Minor Equivalence of Matrices
+  authors:
+  - A. Chatterjee
+  - S. Ghosh
+  - R. Gurjar
+  - R. Raj
+  type: paper
+  id: https://arxiv.org/abs/2410.01961v1
+  relationship: background
+  note: Principal-minor reconstruction provides context for the determinant ratios constrained by a common
+    Markov generator.
+status:
+  scope: For K4, only the reference must lie on the positive locus. The competitor is positive and connected
+    and may use different fixed positive weights. PRIME31 requires compatibility with the literal input
+    table and recovers A23 and B23 in the source orientation. Compatible-model existence, reverse orientation,
+    weighted PRIME31, and recovery from other tables are outside the selected claims.
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+  - method: agent
+    framework: AbPh research and Lean verification workflows
+    tool_setup: Lean 4.36.0, pinned Mathlib, and Lean Lake Comparator
+    prompting_notes: AI systems contributed to the manuscript and wrote the Lean proofs.
+  notes: Mark Gladden designed and directed AbPh through EQP AI and maintains the formalization.
+fidelity:
+  divergences: For K4, only the reference must lie on the positive locus. The competitor is positive and
+    connected and may use different fixed positive weights. PRIME31 requires compatibility with the literal
+    input table and recovers A23 and B23 in the source orientation. Compatible-model existence, reverse
+    orientation, weighted PRIME31, and recovery from other tables are outside the selected claims.
+review:
+  status: agent-reviewed
+  notes: The individual K4 and PRIME31 configurations passed independent statement review, zero-reuse
+    builds, standard-axiom audits and sandboxed comparison with Lean and NanoDa.
+alignment:
+  statements:
+  - source: C109 v0.4, §7 and Appendix G, Table 2, p. 17
+    lean: C109VenueK4.ordinary_generic_identification
+    module: Solution
+    status: proved
+  - source: C109 v0.4, §7 and Appendix G, Table 2, p. 17
+    lean: C109VenueK4.weighted_generic_identification
+    module: Solution
+    status: proved
+  - source: C109 v0.4, §7 and Appendix G, Table 2, p. 17, with Appendix D.3, pp. 14–15
+    lean: C109VenuePrime31.compatible_PRIME31_unique23
+    module: Solution
+    status: proved

@@ -1,0 +1,9 @@
+module
+
+import LeanPool.C109
+
+#print axioms C109DRE21.Prime31Closure.compatible_PRIME31_unique23
+#print axioms CXS61_06n.GenericConnected43.connected_generic_locus
+#print axioms CXS61_06n.GenericConnected43.generic43_identifies_original_affinity
+#print axioms CXS61_06n.GenericWeightedConnected43.connected_generic_locus
+#print axioms CXS61_06n.GenericWeightedConnected43.generic43_identifies_original_affinity

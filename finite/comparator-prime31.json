@@ -1,0 +1,8 @@
+{
+  "challenge_module": "ChallengePrime31",
+  "solution_module": "SolutionPrime31",
+  "theorem_names": ["C109VenuePrime31.compatible_PRIME31_unique23"],
+  "definition_names": [],
+  "permitted_axioms": ["Classical.choice", "Quot.sound", "propext"],
+  "enable_nanoda": true
+}

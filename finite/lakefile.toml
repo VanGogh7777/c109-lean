@@ -1,0 +1,54 @@
+name = "C109Pilot"
+version = "0.1.0"
+defaultTargets = ["C109Proofs"]
+moreLeanArgs = ["-j2", "-M8192", "-D", "Elab.async=false"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "C109Proofs"
+srcDir = "proofs"
+roots = ["LeanPool.C109"]
+
+[[lean_lib]]
+name = "Audit"
+
+[[lean_lib]]
+name = "InterfacePrime31"
+
+[[lean_lib]]
+name = "ChallengePrime31"
+
+[[lean_lib]]
+name = "SolutionPrime31"
+
+[[lean_lib]]
+name = "AuditPrime31"
+
+[[lean_lib]]
+name = "InterfaceK4"
+
+[[lean_lib]]
+name = "ChallengeK4"
+
+[[lean_lib]]
+name = "SolutionK4"
+
+[[lean_lib]]
+name = "AuditK4"
+
+
+[[lean_lib]]
+name = "Interface"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "AuditCombined"

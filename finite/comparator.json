@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "C109VenueK4.ordinary_generic_identification",
+    "C109VenueK4.weighted_generic_identification",
+    "C109VenuePrime31.compatible_PRIME31_unique23"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "enable_nanoda": true
+}

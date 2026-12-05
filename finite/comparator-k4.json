@@ -1,0 +1,15 @@
+{
+  "challenge_module": "ChallengeK4",
+  "solution_module": "SolutionK4",
+  "theorem_names": [
+    "C109VenueK4.ordinary_generic_identification",
+    "C109VenueK4.weighted_generic_identification"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "enable_nanoda": true
+}
